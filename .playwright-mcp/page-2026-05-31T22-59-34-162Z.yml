@@ -1,7 +1,0 @@
-- generic [ref=e3]:
-  - heading "Gestión de Usuarios" [level=1] [ref=e4]
-  - generic [ref=e5]:
-    - textbox "Nombre" [ref=e6]
-    - textbox "Teléfono" [ref=e7]
-    - button "+ Agregar" [ref=e8] [cursor=pointer]
-  - paragraph [ref=e9]: Cargando usuarios...
