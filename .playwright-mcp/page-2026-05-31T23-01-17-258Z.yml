@@ -1,0 +1,37 @@
+- generic [ref=e3]:
+  - heading "Gestión de Usuarios" [level=1] [ref=e4]
+  - generic [ref=e5]:
+    - textbox "Nombre" [ref=e6]
+    - textbox "Teléfono" [ref=e7]
+    - button "+ Agregar" [ref=e8] [cursor=pointer]
+  - table [ref=e32]:
+    - rowgroup [ref=e33]:
+      - row "ID Nombre Teléfono Acciones" [ref=e34]:
+        - columnheader "ID" [ref=e35]
+        - columnheader "Nombre" [ref=e36]
+        - columnheader "Teléfono" [ref=e37]
+        - columnheader "Acciones" [ref=e38]
+    - rowgroup [ref=e39]:
+      - row "1 Cristiano Ronaldo 777-1234 Editar Eliminar" [ref=e40]:
+        - cell "1" [ref=e41]
+        - cell "Cristiano Ronaldo" [ref=e42]
+        - cell "777-1234" [ref=e43]
+        - cell "Editar Eliminar" [ref=e44]:
+          - button "Editar" [ref=e45] [cursor=pointer]
+          - button "Eliminar" [ref=e46] [cursor=pointer]
+      - row "2 Maradona 333-1234 Editar Eliminar" [ref=e47]:
+        - cell "2" [ref=e48]
+        - cell "Maradona" [ref=e49]
+        - cell "333-1234" [ref=e50]
+        - cell "Editar Eliminar" [ref=e51]:
+          - button "Editar" [ref=e52] [cursor=pointer]
+          - button "Eliminar" [ref=e53] [cursor=pointer]
+      - row "3 Lionel Messi 555-9999 Guardar Cancelar" [ref=e61]:
+        - cell "3" [ref=e55]
+        - cell "Lionel Messi" [ref=e56]:
+          - textbox [ref=e62]: Lionel Messi
+        - cell "555-9999" [ref=e57]:
+          - textbox [ref=e63]: 555-9999
+        - cell "Guardar Cancelar" [ref=e64]:
+          - button "Guardar" [active] [ref=e65] [cursor=pointer]
+          - button "Cancelar" [ref=e66] [cursor=pointer]

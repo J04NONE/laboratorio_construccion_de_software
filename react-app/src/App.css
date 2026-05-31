@@ -1,0 +1,130 @@
+.container {
+  max-width: 700px;
+  width: 100%;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Alert */
+.alert {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.alert-close {
+  background: none;
+  border: none;
+  color: #991b1b;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 0;
+  line-height: 1;
+}
+
+/* Create form */
+.create-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+/* Inputs */
+.input {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 0.95rem;
+  min-width: 120px;
+  background: inherit;
+  color: inherit;
+}
+.input:focus {
+  outline: 2px solid #6366f1;
+  border-color: #6366f1;
+}
+.input-sm {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.9rem;
+  width: 100%;
+  flex: unset;
+}
+
+/* Buttons */
+.btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #fff;
+  transition: opacity 0.15s;
+}
+.btn:hover { opacity: 0.85; }
+.btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.btn-green  { background: #16a34a; }
+.btn-blue   { background: #2563eb; }
+.btn-orange { background: #d97706; }
+.btn-red    { background: #dc2626; }
+.btn-gray   { background: #6b7280; }
+
+/* Table */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.table th,
+.table td {
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #e5e7eb;
+  text-align: left;
+}
+.table thead tr {
+  background: #f3f4f6;
+  color: #374151;
+}
+.table tbody tr:hover {
+  background: #f9fafb;
+}
+.actions {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.status-text {
+  color: #6b7280;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .input {
+    border-color: #4b5563;
+  }
+  .table th,
+  .table td {
+    border-color: #374151;
+  }
+  .table thead tr {
+    background: #1f2937;
+    color: #e5e7eb;
+  }
+  .table tbody tr:hover {
+    background: #111827;
+  }
+}
